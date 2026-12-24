@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BSPHONEWORLD Multiservice</title>
+<meta name="claude:search" content="Site vitrine de BSPHONEWORLD Multiservice à Montpellier : maçonnerie et gros œuvre, salle de bain, cloisons, sols, électricité, carrelage, montage de meubles, cuisine, caméras et nettoyage de chantier, pour particuliers, magasins et sociétés. Le client choisit ses services dans une maison illustrée et envoie sa demande de devis sur WhatsApp. Une partie pour les entreprises permet de proposer un chantier à sous-traiter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..900&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0b3d2a;--paper:#fff;--line:#d6e8de;--muted:#4a6457;--accent:#0e8a44;--tint:#eef8f2;--sun:#fde68a;--display:"Archivo","Arial Narrow",system-ui,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-stretch:80%;font-weight:900;line-height:1.05;margin:0;text-transform:uppercase;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,50px)}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #06b6d4;outline-offset:2px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.lead{color:var(--muted);max-width:60ch;margin-top:10px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:12px;padding:11px 20px;font-weight:800;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;text-align:center}
+.btn.go{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{filter:brightness(1.08)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.strip{background:linear-gradient(90deg,#0b7a3c,#0e7490,#6d28d9,#be185d);color:#fff;font-weight:700;font-size:14px;text-align:center;padding:9px 16px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{font-family:var(--display);font-weight:900;font-size:24px;font-stretch:75%;line-height:1;color:var(--ink);text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo svg{width:26px;height:26px;flex:none}
+.logo b{color:var(--accent)}
+.logo small{display:block;font:700 13px/1.2 var(--body);color:var(--muted);margin-top:2px}
+nav{display:flex;gap:4px;margin-left:auto}
+nav a{color:var(--muted);text-decoration:none;font-weight:700;font-size:15px;padding:11px 9px}
+nav a:hover{color:var(--ink)}
+.wa{background:var(--ink);color:#fff;border-radius:999px;padding:11px 18px;font-weight:800;text-decoration:none}
+@media(max-width:860px){nav{display:none}.wa{margin-left:auto}}
+@media(max-width:480px){.logo{font-size:20px}.bar{gap:10px}.wa{padding:11px 14px}.strip{font-size:13px;padding:9px 8px}}
+</style>
+<div class="strip">Montpellier et alentours · Devis gratuit · 06&nbsp;12&nbsp;54&nbsp;53&nbsp;25</div>
+<header><div class="wrap bar">
+  <a class="logo" href="#top" aria-label="BSPHONEWORLD Multiservice, accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" fill="#12a150"/></svg><span>BSPHONE<b>WORLD</b><small>Multiservice</small></span></a>
+  <nav aria-label="Navigation"><a href="#services">Services</a><a href="#devis">Devis</a><a href="#entreprises">Entreprises</a><a href="#realisations">Réalisations</a><a href="#contact">Contact</a></nav>
+  <a class="wa" href="https://wa.me/33612545325" target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+
+<main id="top">
+<style>
+.hero{padding:0;background:#c9f2dc;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:end}
+.htxt{padding:48px 0 56px;align-self:center}
+h1{font-size:clamp(40px,5.4vw,64px)}
+.htxt p{font-size:18px;margin:18px 0 24px;max-width:46ch}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.house{display:block;width:100%;max-width:640px;margin:0 auto;height:auto}
+.room{cursor:pointer;outline:none}
+.room .hit{fill:transparent;stroke:transparent;stroke-width:6}
+.room:hover .hit{stroke:#fff}
+.room:focus-visible .hit{stroke:#06b6d4}
+.room.on .hit{stroke:#0b3d2a}
+.room .pill{fill:#fff}
+.room text{font:800 22px var(--display);font-stretch:80%;fill:#0b3d2a}
+.room .tick{display:none}
+.room.on .pill{fill:#0b3d2a}.room.on text{fill:#fff}
+.bulb{animation:glow 4s ease-in-out infinite}
+@keyframes glow{50%{opacity:.45}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:0}.htxt{padding:36px 0 12px}}
+</style>
+<section class="hero"><div class="wrap">
+  <div class="htxt">
+    <h1>Un seul contact pour tous vos travaux</h1>
+    <p>Chez vous, en magasin ou pour votre société : touchez la maison ou choisissez dans la liste, on trouve la bonne personne.</p>
+    <div class="ctas"><a class="btn go" href="#devis" id="heroGo">Faire mon devis</a><a class="btn" href="#entreprises">Je suis une entreprise</a></div>
+  </div>
+  <svg class="house" viewBox="0 0 600 500" role="group" aria-label="Maison en coupe : choisissez vos services">
+    <circle cx="520" cy="62" r="34" fill="#fde68a"/>
+    <path d="M0 470h600v30H0z" fill="#0e8a44"/>
+    <path d="M10 146 230 16l220 130z" fill="#0b3d2a"/><path d="M330 40h34v56l-34-20z" fill="#0b3d2a"/>
+    
+    <path d="M24 140h412v332H24z" fill="#fff"/>
+    <!-- nettoyage -->
+    <g class="room" data-s="nettoyage" role="button" tabindex="0" aria-pressed="false" aria-label="Nettoyage de chantier">
+      <path d="M230 42 66 139h328z" fill="#bfeaf5"/><circle cx="216" cy="80" r="8" fill="#fff"/><circle cx="238" cy="70" r="6" fill="#fff"/><circle cx="246" cy="86" r="5" fill="#fff"/>
+      <path d="M124 114h36l-5 24h-26z" fill="#0e7490"/><path d="M126 114a16 14 0 0 1 32 0" fill="none" stroke="#0b3d2a" stroke-width="3"/>
+      <path d="m298 88 22 32" stroke="#8b6b4a" stroke-width="5"/><path d="m312 120 14-9 20 27h-30z" fill="#f59e0b"/>
+      <path class="hit" d="M230 42 66 139h328z"/><rect class="pill" x="173" y="102" width="114" height="30" rx="9"/><text textLength="94" lengthAdjust="spacingAndGlyphs" x="183" y="125">Nettoyage</text></g>
+    <!-- meubles -->
+    <g class="room" data-s="meubles" role="button" tabindex="0" aria-pressed="false" aria-label="Montage de meubles">
+      <path d="M34 150h192v146H34z" fill="#ddd0fb"/><path d="M34 284h192v12H34z" fill="#8b6b4a"/>
+      <path d="M44 194h66v90H44z" fill="#7c3aed"/><path d="M50 200h25v78H50z" fill="#5b21b6"/><path d="M80 200h25v78H80z" fill="#c4b5fd"/><path d="M80 226h25M80 252h25" stroke="#7c3aed" stroke-width="4"/>
+      <path d="m118 282 20-74 26 6-20 70z" fill="#a78bfa"/><circle cx="142" cy="224" r="3" fill="#5b21b6"/>
+      <path d="M168 262h46v8h-46zM172 270h6v14h-6zM204 270h6v14h-6z" fill="#5b21b6"/><path d="M176 250h20v8h-20z" fill="#f59e0b"/><path d="M196 252h16v4h-16z" fill="#0b3d2a"/>
+      <rect class="hit" x="34" y="150" width="192" height="146"/><rect class="pill" x="42" y="157" width="92" height="30" rx="9"/><text textLength="72" lengthAdjust="spacingAndGlyphs" x="52" y="180">Meubles</text></g>
+    <!-- carrelage -->
+    <g class="room" data-s="carrelage" role="button" tabindex="0" aria-pressed="false" aria-label="Carrelage">
+      <path d="M234 150h192v146H234z" fill="#e4eef0"/><g id="tiles"></g>
+      <path d="M234 284h192v12H234z" fill="#0e7490"/>
+      <path d="M250 246h96v18q0 18-18 18h-60q-18 0-18-18z" fill="#fff"/><path d="M244 240h108v8H244z" fill="#0b3d2a"/><path d="M334 240v-26h-14" fill="none" stroke="#0b3d2a" stroke-width="5"/>
+      <path d="M368 274h44v10h-44zM372 264h36v10h-36z" fill="#06b6d4" stroke="#fff" stroke-width="2"/>
+      <rect class="hit" x="234" y="150" width="192" height="146"/><rect class="pill" x="242" y="157" width="102" height="30" rx="9"/><text textLength="82" lengthAdjust="spacingAndGlyphs" x="252" y="180">Carrelage</text></g>
+    <!-- cuisine -->
+    <g class="room" data-s="cuisine" role="button" tabindex="0" aria-pressed="false" aria-label="Pose de cuisine">
+      <path d="M34 306h192v164H34z" fill="#fbd3e5"/><path d="M34 460h192v10H34z" fill="#8b6b4a"/>
+      <path d="M44 352h52v40H44zM164 352h52v40h-52z" fill="#be185d"/><path d="M70 352v40M190 352v40" stroke="#fbd3e5" stroke-width="3"/>
+      <path d="M116 344h28v24l14 16h-56l14-16z" fill="#0b3d2a"/>
+      <path d="M40 412h180v8H40z" fill="#0b3d2a"/><path d="M44 420h172v40H44z" fill="#ec4899"/><path d="M102 420h56v40h-56z" fill="#fff"/><path d="M110 432h40v22h-40z" fill="#0b3d2a"/><path d="M110 426h40" stroke="#0b3d2a" stroke-width="3"/><path d="M73 420v40M187 420v40" stroke="#fbd3e5" stroke-width="3"/>
+      <path d="M114 400h30v12h-30zM144 403h14v4h-14z" fill="#f59e0b"/>
+      <rect class="hit" x="34" y="306" width="192" height="164"/><rect class="pill" x="42" y="313" width="82" height="30" rx="9"/><text textLength="62" lengthAdjust="spacingAndGlyphs" x="52" y="336">Cuisine</text></g>
+    <!-- electricite -->
+    <g class="room" data-s="electricite" role="button" tabindex="0" aria-pressed="false" aria-label="Électricité">
+      <path d="M234 306h192v164H234z" fill="#fdebbd"/><path d="M234 460h192v10H234z" fill="#8b6b4a"/>
+      <circle class="bulb" cx="378" cy="362" r="40" fill="#fff"/><path d="M378 306v36" stroke="#0b3d2a" stroke-width="4"/><path d="M356 362a22 22 0 0 1 44 0z" fill="#d97706"/><circle cx="378" cy="365" r="8" fill="#fde68a"/>
+      <path d="M248 356h50v60h-50z" fill="#0b3d2a"/><path d="M255 364h36v12h-36zM255 382h36v12h-36z" fill="#fff"/><path d="M261 364v12M269 364v12M277 364v12M285 364v12M261 382v12M269 382v12M277 382v12M285 382v12" stroke="#f59e0b" stroke-width="4"/>
+      <path d="M273 416v26h50" fill="none" stroke="#d97706" stroke-width="4"/><rect x="322" y="432" width="20" height="20" rx="4" fill="#fff" stroke="#0b3d2a" stroke-width="3"/><circle cx="329" cy="442" r="2" fill="#0b3d2a"/><circle cx="336" cy="442" r="2" fill="#0b3d2a"/>
+      <path d="M356 428h60v18h-60zM360 446h6v14h-6zM406 446h6v14h-6zM356 408h60v22h-60z" fill="#d97706"/>
+      <rect class="hit" x="234" y="306" width="192" height="164"/><rect class="pill" x="242" y="313" width="102" height="30" rx="9"/><text textLength="82" lengthAdjust="spacingAndGlyphs" x="252" y="336">Électricité</text></g>
+    <!-- cameras -->
+    <g class="room" data-s="cameras" role="button" tabindex="0" aria-pressed="false" aria-label="Caméras">
+      <path d="m476 190 104 28-60 66z" fill="#fff" opacity=".6"/><path d="M436 172h16v18h-16z" fill="#0b3d2a"/><path d="m450 172 36 10-5 20-36-10z" fill="#0b3d2a"/><circle cx="481" cy="193" r="6" fill="#06b6d4"/>
+      <rect class="hit" x="442" y="124" width="146" height="164" rx="8"/><rect class="pill" x="452" y="131" width="96" height="30" rx="9"/><text textLength="76" lengthAdjust="spacingAndGlyphs" x="462" y="154">Caméras</text></g>
+    <!-- maconnerie -->
+    <g class="room" data-s="maconnerie" role="button" tabindex="0" aria-pressed="false" aria-label="Maçonnerie et gros œuvre">
+      <path d="M448 368h134v102H448z" fill="#e7e5e4"/><rect x="452" y="452" width="30" height="16" fill="#ea580c"/><rect x="484" y="452" width="30" height="16" fill="#c2410c"/><rect x="516" y="452" width="30" height="16" fill="#c2410c"/><rect x="548" y="452" width="30" height="16" fill="#ea580c"/><rect x="452" y="434" width="14" height="16" fill="#c2410c"/><rect x="468" y="434" width="30" height="16" fill="#c2410c"/><rect x="500" y="434" width="30" height="16" fill="#c2410c"/><rect x="532" y="434" width="30" height="16" fill="#ea580c"/><rect x="564" y="434" width="14" height="16" fill="#c2410c"/><rect x="452" y="416" width="30" height="16" fill="#c2410c"/><rect x="484" y="416" width="30" height="16" fill="#ea580c"/><rect x="516" y="416" width="30" height="16" fill="#c2410c"/><rect x="548" y="416" width="30" height="16" fill="#c2410c"/><rect x="452" y="398" width="14" height="16" fill="#c2410c"/><rect x="468" y="398" width="30" height="16" fill="#ea580c"/><rect x="500" y="398" width="30" height="16" fill="#c2410c"/><rect x="532" y="398" width="30" height="16" fill="#c2410c"/><rect x="564" y="398" width="14" height="16" fill="#c2410c"/><rect x="452" y="380" width="30" height="16" fill="#c2410c"/><rect x="484" y="380" width="30" height="16" fill="#c2410c"/>
+      <path d="m520 382 34-10 4 14z" fill="#64748b"/><path d="m555 379 9-4 18-4v8l-18 3z" fill="#8b6b4a"/>
+      <rect class="hit" x="442" y="318" width="150" height="152" rx="8"/><rect class="pill" x="450" y="326" width="128" height="30" rx="9"/><text textLength="108" lengthAdjust="spacingAndGlyphs" x="460" y="349">Maçonnerie</text></g>
+  </svg>
+</div></section>
+
+<style>
+.svcs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.svc{border-radius:18px;padding:24px;color:#fff;display:flex;flex-direction:column;gap:10px}
+.svc h3{font-size:26px}
+.svc p{flex:1}
+.par{display:block;margin-top:8px}
+.svc button{align-self:start;min-height:44px;border:0;border-radius:999px;background:#fff;color:var(--ink);font-weight:800;padding:9px 18px;cursor:pointer;margin-top:8px}
+.svc button[aria-pressed=true]{background:var(--sun)}
+@media(min-width:561px){.svc:last-child{grid-column:span 2}}
+@media(max-width:860px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svcs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="services"><div class="wrap">
+  <h2>À chaque travail, la bonne personne</h2>
+  <p class="lead">Je réalise vos travaux ou je vous mets en relation avec un partenaire du métier. Dans ce cas, le partenaire établit son propre devis et sa facture. Vous pouvez demander plusieurs services en une seule fois.</p>
+  <div class="svcs" id="svcs"></div>
+</div></section>
+
+<style>
+.ou{background:var(--sun)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:28px}
+.trio div{display:flex;flex-direction:column;gap:10px;align-items:start}
+.trio h3{font-size:28px}.trio p{flex:1}
+@media(max-width:760px){.trio{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="ou" id="clients"><div class="wrap">
+  <h2>Chez vous, en magasin, sur chantier</h2>
+  <div class="trio">
+    <div><h3>Particuliers</h3><p>Du gros œuvre aux finitions : maçonnerie, salle de bain, sols, électricité ou cuisine, pour une maison ou un appartement.</p><button class="btn" type="button" data-q="Particulier">Devis particulier</button></div>
+    <div><h3>Magasins et commerces</h3><p>Caméras, électricité, cloisons, montage de mobilier et remise en état. Les horaires se décident avec vous.</p><button class="btn" type="button" data-q="Magasin ou commerce">Devis magasin</button></div>
+    <div><h3>Sociétés et chantiers</h3><p>Gros œuvre, renfort d'équipe, lot à sous-traiter, nettoyage de fin de chantier ou contrat régulier.</p><a class="btn" href="#entreprises">Proposer une mission</a></div>
+  </div>
+</div></section>
+
+<style>
+.devis{background:var(--tint)}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:start;margin-top:28px}
+.form{display:grid;gap:26px}
+fieldset{border:0;padding:0;margin:0}
+legend{font:900 22px/1.1 var(--display);font-stretch:80%;padding:0;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:46px;border:2px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.det{background:#fff;border-radius:14px;padding:16px;margin-top:12px}
+.det h3{font-size:19px;margin-bottom:10px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.f{display:grid;gap:5px;align-content:start}
+.f.w{grid-column:1/-1}
+.f label{font-weight:700;font-size:14px}
+.f input,.f select,.f textarea{width:100%;min-height:48px;border:1px solid #9dbfac;background:#fff;border-radius:10px;padding:10px 12px}
+.f [aria-invalid=true]{border:2px solid #c2410c}
+.paper{position:sticky;top:84px;background:#fff;border-radius:6px;padding:24px;box-shadow:0 18px 40px rgba(11,61,42,.14);border-top:10px solid var(--accent)}
+.paper h3{font-size:26px}
+.paper dl{margin:14px 0 18px}
+.paper dt{font-weight:800;border-top:1px solid var(--line);padding-top:9px}
+.paper dd{margin:0 0 9px;color:var(--muted);overflow-wrap:anywhere}
+.paper .btn{width:100%;margin-top:8px}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+.msg{font-weight:700;margin-top:10px;color:#b93a08}
+.msg.ok{color:var(--accent)}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}.paper{position:static}}
+@media(max-width:480px){.g2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="devis" id="devis"><div class="wrap">
+  <h2>Votre devis en deux minutes</h2>
+  <p class="lead">Choisissez un ou plusieurs services et répondez à l'essentiel. Votre demande part sur WhatsApp, où vous pouvez ajouter des photos.</p>
+  <div class="cols">
+    <form class="form" id="fc" novalidate>
+      <fieldset><legend>De quoi avez-vous besoin ?</legend><div class="chips" id="chipsC"></div><div id="details"></div></fieldset>
+      <fieldset><legend>Où et quand ?</legend><div class="g2">
+        <div class="f w"><label for="c-qui">Vous êtes</label><select id="c-qui" data-l="Client"><option>Particulier</option><option>Magasin ou commerce</option><option>Société</option><option>Syndic ou agence immobilière</option></select></div>
+        <div class="f"><label for="c-ville">Ville ou code postal</label><input id="c-ville" data-l="Lieu" required autocomplete="postal-code" placeholder="ex. Lattes, 34970"></div>
+        <div class="f"><label for="c-quand">Quand ?</label><select id="c-quand" data-l="Quand"><option>Dès que possible</option><option>Dans le mois</option><option>Dans les 3 mois</option><option>Je me renseigne</option></select></div>
+        <div class="f w"><label for="c-msg">Précisions (facultatif)</label><textarea id="c-msg" data-l="Précisions" rows="3" placeholder="Étage, accès, matériel déjà acheté…"></textarea></div></div></fieldset>
+      <fieldset><legend>Comment vous joindre ?</legend><div class="g2">
+        <div class="f"><label for="c-nom">Nom</label><input id="c-nom" data-l="Nom" required autocomplete="name"></div>
+        <div class="f"><label for="c-tel">Téléphone</label><input id="c-tel" data-l="Téléphone" required type="tel" autocomplete="tel"></div></div></fieldset>
+    </form>
+    <aside class="paper" aria-label="Récapitulatif de votre demande"><h3>Votre demande</h3><dl id="recC"></dl>
+      <a class="btn go" id="sendC" href="https://wa.me/33612545325" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+      <button class="btn" type="button" id="copyC">Copier la demande</button><p class="msg" id="msgC" role="status" hidden></p>
+      <p class="note">Rien n'est envoyé tant que vous n'avez pas validé dans WhatsApp. Le prix est fixé par le professionnel qui fait les travaux, après échange ou visite. Aucun devis n'est signé sans une assurance valable pour les travaux demandés.</p></aside>
+  </div>
+</div></section>
+
+<style>
+.pro{background:var(--ink);color:#fff}
+.pro .lead{color:#cfe6da}
+.pro legend{color:var(--sun)}
+.pro .chip{background:transparent;color:#fff;border-color:#5f8f79}
+.pro .chip[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.pro .f input,.pro .f select,.pro .f textarea,.pro .paper{color:var(--ink)}
+.pro .paper{border-top-color:#f59e0b}
+.pro .f [aria-invalid=true]{border:3px solid #fb923c}
+</style>
+<section class="pro" id="entreprises"><div class="wrap">
+  <h2>Entreprises : un chantier à sous-traiter ?</h2>
+  <p class="lead">Lot complet, renfort d'équipe ou intervention en magasin : décrivez la mission, on y répond ou on vous met en relation avec un partenaire disponible.</p>
+  <div class="cols">
+    <form class="form" id="fp" novalidate>
+      <fieldset><legend>Quels métiers cherchez-vous&nbsp;?</legend><div class="chips" id="chipsP"></div></fieldset>
+      <fieldset><legend>La mission</legend><div class="g2">
+        <div class="f"><label for="p-type">Type de mission</label><select id="p-type" data-l="Mission"><option>Lot complet à sous-traiter</option><option>Renfort d'équipe</option><option>Intervention ponctuelle</option><option>Contrat régulier</option></select></div>
+        <div class="f"><label for="p-lieu">Lieu du chantier</label><input id="p-lieu" data-l="Lieu" required placeholder="ex. Nîmes"></div>
+        <div class="f"><label for="p-debut">Début souhaité</label><input id="p-debut" data-l="Début" type="date"></div>
+        <div class="f"><label for="p-duree">Durée estimée</label><input id="p-duree" data-l="Durée" placeholder="ex. 2 semaines"></div>
+        <div class="f"><label for="p-nb">Nombre d'intervenants</label><input id="p-nb" data-l="Intervenants" type="number" min="1" inputmode="numeric" placeholder="ex. 3"></div>
+        <div class="f"><label for="p-prix">Base de prix</label><select id="p-prix" data-l="Base de prix"><option>À définir ensemble</option><option>Forfait</option><option>À la journée</option><option>Au m² ou à l'unité</option></select></div>
+        <div class="f w"><label for="p-msg">Description des travaux</label><textarea id="p-msg" data-l="Travaux" rows="4" required placeholder="Surfaces, quantités, fournitures incluses ou non, horaires…"></textarea></div></div></fieldset>
+      <fieldset><legend>Votre entreprise</legend><div class="g2">
+        <div class="f"><label for="p-soc">Société</label><input id="p-soc" data-l="Société" required autocomplete="organization"></div>
+        <div class="f"><label for="p-siret">SIRET (facultatif)</label><input id="p-siret" data-l="SIRET" inputmode="numeric"></div>
+        <div class="f"><label for="p-nom">Contact</label><input id="p-nom" data-l="Contact" required autocomplete="name"></div>
+        <div class="f"><label for="p-tel">Téléphone</label><input id="p-tel" data-l="Téléphone" required type="tel" autocomplete="tel"></div></div></fieldset>
+    </form>
+    <aside class="paper" aria-label="Récapitulatif de la mission"><h3>Votre mission</h3><dl id="recP"></dl>
+      <a class="btn go" id="sendP" href="https://wa.me/33612545325" target="_blank" rel="noopener">Envoyer sur WhatsApp</a>
+      <button class="btn" type="button" id="copyP">Copier la demande</button><p class="msg" id="msgP" role="status" hidden></p>
+      <p class="note">Plans et photos : ajoutez-les directement dans la conversation WhatsApp.</p></aside>
+  </div>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:3fr 2fr;gap:44px 28px;margin-top:28px}
+.gal article:first-child{grid-column:1/-1;display:grid;grid-template-columns:2fr 5fr;gap:28px;align-items:center}
+.gal article{display:flex;flex-direction:column;justify-content:space-between}
+.gal h3{font-size:28px}.gal article:first-child h3{font-size:clamp(30px,3.6vw,44px)}
+.gal article p{color:var(--muted);margin:8px 0 14px}
+.pics{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:10px}
+.pics button{position:relative;padding:0;border:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:var(--tint)}
+.pics img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover}
+.pics span{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--ink);font-weight:800;font-size:14px;border-radius:999px;padding:4px 12px}
+.pics button:last-child span{background:var(--accent);color:#fff}
+.film{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:48px;align-items:center;background:var(--ink);color:#fff;border-radius:22px;padding:32px;margin-top:44px}
+.film video{display:block;width:100%;aspect-ratio:9/16;border-radius:14px;background:#000}
+.film h3{font-size:clamp(32px,4.4vw,52px)}.film p{color:#cfe6da;margin-top:10px;font-size:17px}
+.film ul{list-style:none;padding:0;margin:22px 0 26px;font-weight:700;font-size:18px}
+.film li{padding:10px 0;border-top:1px solid #ffffff33}
+@media(max-width:700px){.film{grid-template-columns:minmax(0,1fr);gap:24px;padding:18px}}
+#zoom{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
+#zoom::backdrop{background:#06231acc}
+#zoom img{display:block;width:auto;height:auto;max-width:94vw;max-height:84vh;border-radius:12px}
+#zoom button{display:block;margin:10px auto 0;background:#fff}
+@media(max-width:860px){.gal,.gal article:first-child{grid-template-columns:minmax(0,1fr)}.gal article:first-child{gap:0}}
+@media(max-width:560px){.pics{grid-auto-flow:row;grid-template-columns:1fr 1fr}.pics button:nth-child(3){grid-column:span 2}.pics button:nth-child(3) img{aspect-ratio:1}}
+.ph2{margin-top:64px}
+.parts{display:grid;gap:14px;margin-top:22px}
+.parts article{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;background:#9a3412;color:#fff;border-radius:18px;padding:26px}
+.parts h3{font-size:clamp(30px,4vw,44px)}.parts p{margin-top:6px;font-size:17px}
+.parts .btn{background:#fff;border-color:#fff}
+.join{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--sun);border-radius:18px;padding:24px;margin-top:28px}
+.join h3{font-size:26px}
+</style>
+<section id="realisations"><div class="wrap">
+  <h2>Nos réalisations</h2>
+  <p class="lead" id="galLead">Avant, pendant, après : touchez une photo pour l'agrandir.</p>
+  <div class="gal" id="gal"></div>
+  <div class="film"><video src="photos/douche-etapes.mp4" poster="photos/douche-video.jpg" controls muted playsinline preload="none" aria-label="La douche étape par étape, vidéo sans son"></video>
+    <div><h3>La douche en 30 secondes</h3><p>Le même chantier, filmé étape par étape.</p>
+      <ul><li>Dépose de la baignoire</li><li>Structure métallique</li><li>Plaques hydrofuges</li><li>Carrelage des murs</li><li>Carrelage du sol</li><li>Receveur et paroi posés</li></ul>
+      <a class="btn go" href="#devis">Demander un devis</a></div></div>
+  <dialog id="zoom" aria-label="Photo agrandie"><img alt=""><button class="btn" type="button">Fermer</button></dialog>
+  <div id="blocPart" hidden><h2 class="ph2">Nos partenaires</h2>
+  <p class="lead">Chaque partenaire est une entreprise indépendante. Il fait son devis, réalise les travaux et vous facture directement.</p>
+  <div class="parts" id="parts"></div></div>
+  <div class="join"><div><h3>Vous êtes du métier ?</h3><p>Rejoignez les partenaires et montrez vos chantiers ici.</p></div><a class="btn" id="join" href="https://wa.me/33612545325" target="_blank" rel="noopener">Devenir partenaire</a></div>
+</div></section>
+
+<style>
+footer{background:var(--accent);color:#fff;padding:52px 0 28px}
+footer a{color:#fff}
+.foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:end}
+.tel{display:block;font:900 clamp(38px,7vw,72px)/1.05 var(--display);font-stretch:80%;text-decoration:none;margin-top:8px}
+.legal{margin-top:30px}
+.legal details{border-top:1px solid #ffffff66}
+.legal summary{cursor:pointer;font-weight:800;padding:13px 0}
+.legal p{max-width:75ch;margin-bottom:12px}
+.fin{border-top:1px solid #ffffff66;padding-top:16px;font-size:14px}
+</style>
+</main>
+<footer id="contact"><div class="wrap">
+  <div class="foot"><div><h2>Parlons de vos travaux</h2><a class="tel" href="tel:+33612545325">06 12 54 53 25</a></div><p>Appel ou WhatsApp<br>Montpellier et alentours</p></div>
+  <div class="legal">
+    <details id="mentions"><summary>Mentions légales</summary>
+      <p><b>Éditeur et directeur de la publication :</b> <span data-e="nom"></span>, entrepreneur individuel (EI), sous le nom commercial BSPHONEWORLD.</p>
+      <p><b>SIRET :</b> <span data-e="siret"></span><br><b>Adresse :</b> <span data-e="adresse"></span><br><b>Téléphone :</b> 06 12 54 53 25</p>
+      <p><b>Hébergeur :</b> GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+      <p>Les partenaires présentés sont des entreprises indépendantes. Quand un partenaire réalise les travaux, il établit son devis et sa facture, et répond de son travail. BSPHONEWORLD Multiservice peut recevoir une commission de sa part.</p></details>
+    <details id="confidentialite"><summary>Confidentialité</summary>
+      <p>Ce que vous écrivez dans les formulaires reste sur votre appareil. Rien n'est enregistré par ce site. Votre demande nous parvient seulement si vous l'envoyez vous-même par WhatsApp.</p>
+      <p>Vos coordonnées servent à répondre à votre demande. Nous les transmettons à un partenaire uniquement avec votre accord. Elles sont supprimées au plus tard 3 ans après notre dernier contact, sauf les factures, que la loi oblige à garder plus longtemps.</p>
+      <p>Pour consulter, corriger ou supprimer vos données, contactez-nous au 06 12 54 53 25. Vous pouvez aussi saisir la CNIL sur cnil.fr.</p>
+      <p>Le site n'utilise pas de cookie publicitaire. Les polices de caractères sont chargées depuis Google Fonts, qui reçoit alors votre adresse IP.</p></details>
+  </div>
+  <p class="fin">© 2026 BSPHONEWORLD Multiservice</p>
+</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const WHATSAPP="33612545325";
+
+/* ---- À MODIFIER ICI : services. Chaque question : [id, libellé, choix ou exemple] ---- */
+const S={
+ maconnerie:{n:"Maçonnerie et gros œuvre",c:"#9a3412",d:"Murs, dalles, ouvertures, enduits et maçonnerie générale.",
+  q:[["t","Travaux",["Mur ou muret","Dalle ou chape","Ouverture dans un mur","Enduit ou façade","Extension","Réparation","Autre"]],["n","Dimensions ou surface","ex. mur de 8 m sur 2 m"]]},
+ sdb:{n:"Salle de bain",c:"#1d4ed8",d:"Baignoire remplacée par une douche, receveur, paroi et carrelage.",
+  q:[["t","Travaux",["Remplacer la baignoire par une douche","Rénovation complète","Douche seule","Autre"]],["n","Surface de la pièce","ex. 5 m²"]]},
+ cloisons:{n:"Cloisons et placo",c:"#4d7c0f",d:"Cloisons en plaques de plâtre, passages, doublages et habillages.",
+  q:[["t","Travaux",["Créer une cloison","Doubler un mur","Faux plafond","Réparation","Autre"]],["n","Dimensions ou surface","ex. 4 m sur 2,50 m"]]},
+ sols:{n:"Sols et parquet",c:"#854d0e",d:"Lames PVC clipsables, parquet, stratifié et plinthes.",
+  q:[["t","Revêtement",["Lames PVC","Parquet ou stratifié","Plinthes seulement","Je ne sais pas"]],["n","Surface","ex. 20 m²"]]},
+ electricite:{n:"Électricité",c:"#b45309",d:"Prises, luminaires, tableau, recherche de panne et rénovation.",
+  q:[["t","Travaux",["Prises ou interrupteurs","Luminaires","Tableau électrique","Panne","Rénovation complète","Autre"]],["n","Nombre de points ou surface","ex. 6 prises"]]},
+ carrelage:{n:"Carrelage",c:"#0e7490",d:"Sols, murs, salle de bain, crédence et terrasse.",
+  q:[["t","Où ?",["Sol intérieur","Salle de bain","Crédence de cuisine","Terrasse","Autre"]],["n","Surface","ex. 18 m²"]]},
+ meubles:{n:"Montage de meubles",c:"#6d28d9",d:"Armoires, lits, dressings, bureaux et meubles en kit.",
+  q:[["t","Type de meuble",["Armoire ou dressing","Lit","Bureau ou étagères","Plusieurs meubles","Autre"]],["n","Nombre et marque","ex. 2, IKEA PAX"]]},
+ cuisine:{n:"Cuisine",c:"#be185d",d:"Pose des meubles, du plan de travail et de l'électroménager.",
+  q:[["t","Travaux",["Pose complète","Meubles seulement","Plan de travail","Électroménager","Dépose de l'ancienne cuisine"]],["n","Longueur ou nombre de meubles","ex. 4 m, 9 meubles"]]},
+ cameras:{n:"Caméras",c:"#0b3d2a",d:"Pose, appairage et remplacement, chez vous ou en magasin.",
+  q:[["t","Lieu",["Maison ou appartement","Commerce","Entrepôt","Autre"]],["n","Nombre de caméras","ex. 4"]]},
+ nettoyage:{n:"Nettoyage de chantier",c:"#0f766e",d:"Nettoyage pendant et après travaux, remise en état des locaux. Sans évacuation de gros gravats.",
+  q:[["t","Type de nettoyage",["Fin de chantier","Pendant le chantier","Remise en état de locaux","Autre"]],["n","Surface","ex. 120 m²"]]},
+ autre:{n:"Autre besoin",c:"#334155",d:"Votre besoin n'est pas dans la liste ? Décrivez-le, on cherche la bonne personne.",q:[["n","Décrivez votre besoin","ex. fixer une télé au mur"]]}
+};
+/* ---- À MODIFIER ICI : votre entreprise, pour les mentions légales ---- */
+const ENTREPRISE={nom:"Brahim Semail",siret:"520 544 917 00062",adresse:"260 Avenue du Puech de Massane, 34080 Montpellier"};
+/* ---- À MODIFIER ICI : partenaires. m = services de la liste ci-dessus ---- */
+// Exemple : {n:"Nom du partenaire", d:"Sa spécialité.", m:["maconnerie","nettoyage"]}
+const PARTENAIRES=[];
+/* ---- À MODIFIER ICI : réalisations. Photos : [fichier du dossier photos, étiquette] ---- */
+const REALISATIONS=[
+ {t:"D'une baignoire à une grande douche",d:"Dépose de la baignoire, pose du receveur, carrelage aspect pierre et paroi coulissante noire.",p:[["sdb-avant","Avant"],["sdb-pendant","Pendant"],["sdb-apres","Après"]]},
+ {t:"Un sol neuf",d:"Pose de lames PVC clipsables aspect bois et de plinthes en bois.",p:[["sol-avant","Avant"],["sol-pendant","Pendant"],["sol-apres","Après"]]},
+ {t:"Une cloison pour la cuisine",d:"Cloison en plaques de plâtre, avec un passage et une ouverture.",p:[["cloison-pendant","Pendant"],["cloison-apres","Plaques posées"]]}
+];
+
+const esc=t=>String(t).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const wa=t=>"https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(t);
+let C=new Set(), P=new Set(), D={};
+
+$("#tiles").innerHTML=Array.from({length:32},(_,i)=>{const x=i%8,y=i>>3;return (y===3&&x>4)||(y===2&&x>6)?"":`<rect x="${235+x*24}" y="${191+y*23.5}" width="22" height="21.5" fill="${(x+y)%3?"#7dd3e0":"#22a7bd"}"/>`}).join("");
+$("#svcs").innerHTML=Object.keys(S).map(k=>`<article class="svc" style="background:${S[k].c}"><h3>${S[k].n}</h3><p>${S[k].d}${PARTENAIRES.filter(p=>p.m.includes(k)).map(p=>`<b class="par">Avec ${esc(p.n)}</b>`).join("")}</p><button type="button" data-s="${k}"></button></article>`).join("");
+const chips=()=>Object.keys(S).map(k=>`<button type="button" class="chip" data-s="${k}">${S[k].n}</button>`).join("");
+$("#chipsC").innerHTML=chips(); $("#chipsP").innerHTML=chips();
+$("#gal").innerHTML=REALISATIONS.map(r=>`<article><div><h3>${esc(r.t)}</h3><p>${esc(r.d)}</p></div><div class="pics">${r.p.map(([f,l])=>`<button type="button"><img src="photos/${f}.jpg" alt="${esc(r.t+", "+l.toLowerCase())}" width="900" height="1200" loading="lazy"><span>${esc(l)}</span></button>`).join("")}</div></article>`).join("");
+$("#blocPart").hidden=!PARTENAIRES.length;
+$("#parts").innerHTML=PARTENAIRES.map((p,i)=>`<article><div><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p></div><button class="btn" type="button" data-p="${i}">Demander un devis</button></article>`).join("");
+$$("[data-e]").forEach(e=>e.textContent=ENTREPRISE[e.dataset.e]||"à compléter");
+const zoom=$("#zoom");
+$$(".pics button").forEach(b=>b.addEventListener("click",()=>{const i=b.querySelector("img"),z=zoom.querySelector("img");z.src=i.src;z.alt=i.alt;zoom.showModal()}));
+zoom.addEventListener("click",()=>zoom.close());
+$("#join").href=wa("Bonjour, je souhaite devenir partenaire de BSPHONEWORLD Multiservice.\nMon métier : \nMa ville : ");
+
+function drawDetails(){
+  $("#details").innerHTML=[...C].map(k=>`<div class="det"><h3>${S[k].n}</h3><div class="g2">${S[k].q.map(([id,l,o])=>{const i=`d-${k}-${id}`,v=D[i]??(Array.isArray(o)?o[0]:"");D[i]=v;
+    return `<div class="f"><label for="${i}">${l}</label>${Array.isArray(o)?`<select id="${i}">${o.map(x=>`<option${x===v?" selected":""}>${esc(x)}</option>`).join("")}</select>`:`<input id="${i}" value="${esc(v)}" placeholder="${esc(o)}">`}</div>`}).join("")}</div></div>`).join("");
+}
+const val=e=>e.type==="date"&&e.value?e.value.split("-").reverse().join("/"):e.value.trim();
+const fields=f=>$$(f+" [data-l]").map(e=>[e.dataset.l,val(e)]).filter(r=>r[1]);
+const rowsC=()=>[...[...C].map(k=>[S[k].n,S[k].q.map(([id])=>(D[`d-${k}-${id}`]||"").trim()).filter(Boolean).join(", ")||"à préciser"]),...fields("#fc")];
+const rowsP=()=>[...(P.size?[["Métiers",[...P].map(k=>S[k].n).join(", ")]]:[]),...fields("#fp")];
+const text=(t,r)=>t+"\n\n"+r.map(([a,b])=>`${a} : ${b}`).join("\n");
+const txtC=()=>text("Bonjour BSPHONEWORLD Multiservice, je souhaite un devis :",rowsC());
+const txtP=()=>text("Bonjour BSPHONEWORLD Multiservice, nous avons une mission à sous-traiter :",rowsP());
+
+function sync(){
+  const press=(el,on)=>{el.setAttribute("aria-pressed",on);el.classList.toggle("on",on)};
+  $$(".room,#chipsC .chip,.svc button").forEach(e=>press(e,C.has(e.dataset.s)));
+  $$("#chipsP .chip").forEach(e=>press(e,P.has(e.dataset.s)));
+  $$(".svc button").forEach(b=>b.textContent=C.has(b.dataset.s)?"Ajouté au devis ✓":"Ajouter au devis");
+  $("#heroGo").textContent=C.size?`Continuer mon devis (${C.size})`:"Faire mon devis";
+  const dl=r=>r.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("");
+  $("#recC").innerHTML=(C.size?"":"<dt>Services</dt><dd>Choisissez au moins un service.</dd>")+dl(rowsC());
+  $("#recP").innerHTML=(P.size?"":"<dt>Métiers</dt><dd>Choisissez au moins un métier.</dd>")+dl(rowsP());
+  $("#sendC").href=wa(txtC()); $("#sendP").href=wa(txtP());
+}
+$$("[data-q]").forEach(b=>b.addEventListener("click",()=>{$("#c-qui").value=b.dataset.q;sync();$("#devis").scrollIntoView()}));
+$$("[data-p]").forEach(b=>b.addEventListener("click",()=>{PARTENAIRES[b.dataset.p].m.forEach(k=>C.add(k));drawDetails();sync();$("#devis").scrollIntoView()}));
+const toggle=k=>{C.has(k)?C.delete(k):C.add(k);drawDetails();sync()};
+$$(".room,#chipsC .chip,.svc button").forEach(e=>e.addEventListener("click",()=>toggle(e.dataset.s)));
+$$(".room").forEach(e=>e.addEventListener("keydown",v=>{if(v.key==="Enter"||v.key===" "){v.preventDefault();toggle(e.dataset.s)}}));
+$$("#chipsP .chip").forEach(e=>e.addEventListener("click",()=>{const k=e.dataset.s;P.has(k)?P.delete(k):P.add(k);sync()}));
+["#fc","#fp"].forEach(f=>{$(f).addEventListener("submit",e=>e.preventDefault());
+  $(f).addEventListener("input",e=>{if(e.target.id.startsWith("d-"))D[e.target.id]=e.target.value;if(e.target.value.trim())e.target.removeAttribute("aria-invalid");$(f==="#fc"?"#msgC":"#msgP").hidden=true;sync()})});
+
+function say(id,t,ok){const m=$(id);m.hidden=false;m.className="msg"+(ok?" ok":"");m.textContent=t}
+function valid(form,set,msg){
+  const bad=$$(form+" [required]").filter(e=>{const b=!e.value.trim()||(e.type==="tel"&&e.value.replace(/\D/g,"").length<9);b?e.setAttribute("aria-invalid","true"):e.removeAttribute("aria-invalid");return b});
+  if(set.size&&!bad.length)return true;
+  const names=[...(set.size?[]:[form==="#fc"?"un service":"un métier"]),...bad.map(e=>e.dataset.l.toLowerCase())];
+  say(msg,"À compléter : "+names.join(", ")+".");
+  (set.size?bad[0]:$(form+" .chip")).focus();return false;
+}
+[["#sendC","#copyC","#fc",()=>C,"#msgC",txtC],["#sendP","#copyP","#fp",()=>P,"#msgP",txtP]].forEach(([s,c,f,set,m,t])=>{
+  $(s).addEventListener("click",e=>{if(!valid(f,set(),m))e.preventDefault();else say(m,"WhatsApp s'ouvre : appuyez sur Envoyer pour terminer.",true)});
+  $(c).addEventListener("click",async()=>{if(!valid(f,set(),m))return;try{await navigator.clipboard.writeText(t());say(m,"Demande copiée. Collez-la dans un message au 06 12 54 53 25.",true)}catch{say(m,"La copie n'a pas marché. Utilisez le bouton WhatsApp.")}});
+});
+
+function start(d={}){
+  C=new Set((d.C||[]).filter(k=>S[k]));P=new Set((d.P||[]).filter(k=>S[k]));D=d.D||{};
+  Object.entries(d.F||{}).forEach(([i,v])=>{const e=document.getElementById(i);if(e)e.value=v});
+  drawDetails();sync();
+}
+const hot=window.claude?.hot;
+hot?.snapshot?.(()=>({C:[...C],P:[...P],D,F:Object.fromEntries($$("[data-l]").map(e=>[e.id,e.value]))}));
+start();
+if(hot?.ready)hot.ready(d=>{if(d&&d.C)start(d)});
+}
+</script>
+</body>
+</html>
